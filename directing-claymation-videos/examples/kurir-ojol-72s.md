@@ -132,6 +132,9 @@ Empty miniature practical set of Three-story pastel peach-and-cream Indonesian k
 Empty miniature practical set of Quiet Indonesian neighborhood street at night featuring a closed dark charcoal corrugated metal rolling-door storefront with a heavy silver padlock on the concrete sidewalk, black-and-white painted curb, overhead utility wires, and a warm yellow streetlamp glowing against a cool blue dusk sky, completely empty with zero people and zero vehicles, handmade claymation / plasticine stop-motion miniature architecture with visible fingerprint texture and small imperfections, tilt-shift shallow depth of field, cool blue dusk and warm streetlamp glow, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 ```
 
+> **✅ GERBANG SINKRONISASI INGREDIENT (`INGREDIENT SYNC`):**
+> Cek semua gambar hasil Nano Banana sebelum lanjut ke Tahap 4. Jika warna jaket, kaos, daster, atau properti (kotak kardus / kotak styrofoam bersolasi merah) berbeda dari teks di atas, samakan teks Visual Anchor & Setting terlebih dahulu agar gambar dan teks tidak bentrok.
+
 ---
 
 ## Tahap 4 — PROMPT KLIP (9 Klip × 8 Detik = 72 Detik, Siap Tempel Google Flow)
@@ -141,11 +144,14 @@ Empty miniature practical set of Quiet Indonesian neighborhood street at night f
 ### Klip 1/9 — Hook: Salah Titik GPS (0–8s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Daylight`
 - **Ingredients (3/3):** `ING-CHAR-1A` (Kurir Full-Body), `ING-CHAR-1B` (Kurir Face), `ING-LOC-1` (Gang Siang)
+- **Mode & Transisi:** `Ingredients to Video` *(pembuka cerita di gang kampung)*
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, soft warm natural daylight, pastel Indonesian neighborhood, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Pastel Indonesian residential lane with cream and soft-mint houses, warm terracotta clay tile roofs, weathered brown and green iron fences, black-and-white painted concrete curbs, potted tropical plants, overhead black utility wires against a soft blue sky with sculpted clay clouds.
+
+Start frame / Continuity: From the very first frame [0s], the plain brown cardboard parcel box sits secured on the moped rear rack; no other characters are on the lane yet.
 
 Character: Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers; riding a vintage unbranded black-and-white underbone moped with cream leg shield and chrome spoke wheels.
 
@@ -170,11 +176,14 @@ End frame: Rider seated on parked moped beside weathered iron fence looking up f
 ### Klip 2/9 — Eskalasi 1: Alamat "Samping Pohon" (8–16s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Daylight`
 - **Ingredients (3/3):** `ING-CHAR-1A` (Kurir Full-Body), `ING-CHAR-2A` (Pria Biru Full-Body), `ING-LOC-1` (Gang Siang)
+- **Mode & Transisi:** `Frames to Video` *(disarankan pakai End frame Klip 1 sebagai Start frame agar posisi motor & pagar tidak berubah)* atau `Ingredients to Video` (buka dengan *Medium two-shot* rapat jika tanpa Start frame).
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, soft warm natural daylight, pastel Indonesian neighborhood, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Pastel Indonesian residential lane with cream and soft-mint houses, warm terracotta clay tile roofs, weathered brown and green iron fences, black-and-white painted concrete curbs, potted tropical plants, overhead black utility wires against a soft blue sky with sculpted clay clouds.
+
+Start frame / Continuity: From [0s], the delivery rider remains seated on his parked vintage moped beside the same iron fence and black-and-white curb with the brown cardboard box on the rack as the chubby man steps out of the gate.
 
 Characters:
 - Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers; seated on a parked vintage unbranded black-and-white underbone moped with cream leg shield and chrome spoke wheels.
@@ -200,11 +209,14 @@ End frame: Chubby man frozen mid-gasp in extreme close-up, wide-eyed and speechl
 ### Klip 3/9 — Eskalasi 2: Paket COD Minta Dibuka (16–24s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Daylight`
 - **Ingredients (3/3):** `ING-CHAR-1A` (Kurir Full-Body), `ING-CHAR-3A` (Anak Oranye Full-Body), `ING-LOC-1` (Gang Siang)
+- **Mode & Transisi:** `Ingredients to Video` *(hard cut ke pelanggan baru di titik antar berikutnya)*
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, soft warm natural daylight, pastel Indonesian neighborhood, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Pastel Indonesian residential lane with cream and soft-mint houses, warm terracotta clay tile roofs, weathered brown and green iron fences, black-and-white painted concrete curbs, potted tropical plants, overhead black utility wires against a soft blue sky with sculpted clay clouds.
+
+Start frame / Continuity: From [0s], the delivery rider is already standing beside his parked moped holding a sealed plain brown cardboard parcel box in both gloved hands; no speech during [0-2s], footsteps SFX only.
 
 Characters:
 - Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers; standing beside a parked vintage unbranded black-and-white underbone moped with cream leg shield and chrome spoke wheels.
@@ -231,11 +243,14 @@ End frame: Extreme close-up of rider's stoic exhausted face under his olive-gree
 ### Klip 4/9 — Eskalasi 2 (Penutup): Serahkan Kotak & Pergi (24–32s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Daylight`
 - **Ingredients (3/3):** `ING-CHAR-1B` (Kurir Face), `ING-CHAR-3A` (Anak Oranye Full-Body), `ING-LOC-1` (Gang Siang)
+- **Mode & Transisi:** `Frames to Video` *(disarankan dari End frame Klip 3)* atau `Ingredients to Video` *(aman karena dibuka dengan Medium cutaway rapat, bukan Wide Shot penuh)*.
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, soft warm natural daylight, pastel Indonesian neighborhood, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Pastel Indonesian residential lane with cream and soft-mint houses, warm terracotta clay tile roofs, weathered brown and green iron fences, black-and-white painted concrete curbs, potted tropical plants, overhead black utility wires against a soft blue sky with sculpted clay clouds.
+
+Start frame / Continuity: From [0s], the teen boy stands stunned right in front of the rider holding the sealed plain brown parcel box; no speech across the entire clip, physical SFX only.
 
 Characters:
 - Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers; riding a vintage unbranded black-and-white underbone moped with cream leg shield and chrome spoke wheels.
@@ -259,11 +274,14 @@ End frame: Wide shot down the pastel lane with rider fading ahead on his moped a
 ### Klip 5/9 — Eskalasi 3: Tuduhan Ayam Geprek Dicomot (32–40s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Daylight`
 - **Ingredients (3/3):** `ING-CHAR-1A` (Kurir Full-Body), `ING-CHAR-4A` (Ibu Full-Body), `ING-LOC-2` (Teras Rumah)
+- **Mode & Transisi:** `Ingredients to Video` *(hard cut pindah lokasi ke teras rumah baru)*
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, soft warm natural daylight, pastel Indonesian neighborhood, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Cozy Indonesian front porch with pastel beige stucco walls, terracotta tile awning, wooden front door and shuttered window, dark iron gate, and terracotta potted plants in warm afternoon light.
+
+Start frame / Continuity: From [0s], the white styrofoam takeout box is already held in the woman's hands with its plain red tape seal completely intact; no speech during [0-2s].
 
 Characters:
 - Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers.
@@ -290,11 +308,14 @@ End frame: Over-the-shoulder shot on rider standing calm and tired facing the wo
 ### Klip 6/9 — Eskalasi 3 (Penutup): Porsi Promo & Balik Badan (40–48s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Daylight`
 - **Ingredients (3/3):** `ING-CHAR-1B` (Kurir Face), `ING-CHAR-4B` (Ibu Face), `ING-LOC-2` (Teras Rumah)
+- **Mode & Transisi:** `Frames to Video` *(disarankan dari End frame Klip 5)* atau `Ingredients to Video` *(aman karena dibuka dengan Close-Up wajah kurir, bukan Wide Shot)*.
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, soft warm natural daylight, pastel Indonesian neighborhood, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Cozy Indonesian front porch with pastel beige stucco walls, terracotta tile awning, wooden front door and shuttered window, dark iron gate, and terracotta potted plants in warm afternoon light.
+
+Start frame / Continuity: From [0s], the woman remains holding the intact red-taped white styrofoam box at the porch iron gate while facing the rider in close-up.
 
 Characters:
 - Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers.
@@ -318,11 +339,14 @@ End frame: Long shot of rider walking away out the porch iron gate while woman s
 ### Klip 7/9 — Eskalasi 4: Kos Tiga Lantai Mager Turun (48–56s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Daylight`
 - **Ingredients (3/3):** `ING-CHAR-1A` (Kurir Full-Body), `ING-CHAR-4A` (Ibu Full-Body), `ING-LOC-3` (Kos 3 Lantai)
+- **Mode & Transisi:** `Ingredients to Video` *(hard cut pindah lokasi ke halaman kos 3 lantai)*
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, soft warm natural daylight, pastel Indonesian neighborhood, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Three-story pastel peach-and-cream Indonesian kos boarding house with stacked horizontal balconies, dark grey balcony railings, wooden room doors, and a neat grey herringbone paving-block courtyard below.
+
+Start frame / Continuity: From [0s], the woman is already leaning over the third-floor balcony railing while the rider stands down on the paving courtyard beside his parked moped cradling a plain brown parcel box.
 
 Characters:
 - Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers; standing beside a parked vintage unbranded black-and-white underbone moped with cream leg shield and chrome spoke wheels.
@@ -349,11 +373,14 @@ End frame: Bird's-eye top-down view down onto tiny rider and moped standing stil
 ### Klip 8/9 — Punchline Setup: Malam di Depan Ruko Gembok (56–64s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Night`
 - **Ingredients (3/3):** `ING-CHAR-1A` (Kurir Full-Body), `ING-CHAR-2B` (Pria Biru Face), `ING-LOC-4` (Jalanan Malam Ruko)
+- **Mode & Transisi:** `Ingredients to Video` *(hard cut ke latar malam di depan ruko tertutup)*
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, cool blue dusk and warm streetlamp glow, pastel Indonesian neighborhood at night, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Quiet Indonesian neighborhood street at night featuring a closed dark charcoal corrugated metal rolling-door storefront with a heavy silver padlock on the concrete sidewalk, black-and-white painted curb, overhead utility wires, and a warm yellow streetlamp glowing against a cool blue dusk sky.
+
+Start frame / Continuity: From [0s], the dark rolling door is tightly shut and locked with the silver padlock, and the rider already holds the glowing unbranded black smartphone in front of his parked moped; no speech during [0-2s].
 
 Characters:
 - Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers; standing beside a parked vintage unbranded black-and-white underbone moped with cream leg shield and chrome spoke wheels.
@@ -380,11 +407,14 @@ End frame: Rider standing beside parked moped under streetlamp thumb-pointing at
 ### Klip 9/9 — Punchline Ending: Menatap HP Pasrah (64–72s)
 - **Durasi & Rasio:** `8s` | `9:16` | **Mode:** `Night`
 - **Ingredients (3/3):** `ING-CHAR-1A` (Kurir Full-Body), `ING-CHAR-1B` (Kurir Face), `ING-LOC-4` (Jalanan Malam Ruko)
+- **Mode & Transisi:** `Frames to Video` *(disarankan dari End frame Klip 8)* atau `Ingredients to Video` *(aman karena dibuka dengan Close-Up wajah di bawah lampu jalan)*.
 
 ```text
 STYLE LOCK: Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, cool blue dusk and warm streetlamp glow, pastel Indonesian neighborhood at night, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 
 Setting: Quiet Indonesian neighborhood street at night featuring a closed dark charcoal corrugated metal rolling-door storefront with a heavy silver padlock on the concrete sidewalk, black-and-white painted curb, overhead utility wires, and a warm yellow streetlamp glowing against a cool blue dusk sky.
+
+Start frame / Continuity: From [0s], the rider stands in the exact same spot beside his parked moped in front of the padlocked dark rolling door holding the glowing unbranded black smartphone.
 
 Character: Young Indonesian delivery rider clay figure with chunky coiled dark-brown curly hair peeking beneath an olive-green open-face helmet with a clear flip visor and a tiny generic white scooter icon, heavy purplish-grey eyebags, half-closed tired droopy eyes, subtle nose freckles, thick dark clay eyebrows, deadpan exhausted face; wearing a forest-green and charcoal-black zip-up jacket with horizontal light-grey reflective strips, a small red-and-white flag patch on each sleeve, and a generic white scooter icon on the chest, dark charcoal cargo pants, fingerless black-and-green riding gloves, black crossbody bag strap, and black-and-white canvas sneakers; standing beside a parked vintage unbranded black-and-white underbone moped with cream leg shield and chrome spoke wheels.
 

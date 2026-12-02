@@ -4,7 +4,7 @@ Agent Skill (**sutradara saja**, kompatibel **Claude Code** & **Codex**) untuk m
 
 ## Isi Repository
 
-- [SKILL.md](./directing-claymation-videos/SKILL.md) — instruksi inti sutradara & alur wajib 5 tahap (*Intake → Proposal + Gerbang Konfirmasi → Ingredient → Prompt Klip → Rakit*)
+- [SKILL.md](./directing-claymation-videos/SKILL.md) — instruksi inti sutradara & alur wajib 5 tahap (*Intake → Proposal + Gerbang Konfirmasi → Ingredient `16:9` Turnaround & Sync → Prompt Klip Standalone/Extend dengan Kunci 180° & Fisika Kausal → Rakit*)
 - [README.md Skill](./directing-claymation-videos/README.md) — panduan penggunaan ringkas skill
 - [references/](./directing-claymation-videos/references/) — referensi `style-lock.md`, `shot-grammar.md`, dan `flow-workflow.md`
 - [examples/kurir-ojol-72s.md](./directing-claymation-videos/examples/kurir-ojol-72s.md) — contoh lengkap 9 klip (72 detik, 31 shot)

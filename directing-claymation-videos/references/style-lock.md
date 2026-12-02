@@ -18,6 +18,8 @@ Handmade claymation / plasticine stop-motion look, visible fingerprint texture a
 Handmade claymation / plasticine stop-motion look, visible fingerprint texture and small imperfections, slightly stepped stop-motion motion (~12 fps feel), miniature practical set, tilt-shift shallow depth of field, cool blue dusk and warm streetlamp glow, pastel Indonesian neighborhood at night, cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
 ```
 
+> **Adaptasi Dunia/Era Lain:** Untuk latar selain kampung Indonesia (mis. serial belajar bahasa Jepang era Edo), ganti hanya frasa lokasi (`pastel Indonesian neighborhood` -> `warm Edo-period traditional Japanese teahouse`) dengan tetap menjaga seluruh token gaya plastisin, sidik jari, ~12 fps, tilt-shift 9:16, dan larangan teks/logo secara identik di setiap klip.
+
 ---
 
 ## 2. Aturan Character Visual Anchor
@@ -39,6 +41,20 @@ Model generasi video tidak mengingat penampilan karakter dari klip sebelumnya ha
 - *"seperti sebelumnya"* / *"same as before"* / *"as seen in the previous clip"*
 - *"the same rider"* / *"the same woman"* tanpa deskripsi ulang
 - *"continue from Clip X"* sebagai pengganti deskripsi karakter
+
+---
+
+## 2B. Aturan Sinkronisasi Ingredient (`Ingredient Sync Rule`)
+
+Jika teks prompt klip menyebut warna yang berbeda dengan gambar Ingredient Nano Banana (misalnya teks menulis *"sofa hijau"* padahal gambar Ingredient sudah jadi *"sofa krem"*, atau teks menulis *"hijab pink"* padahal gambar memakai *"hijab hijau sage"*), model video akan bingung dan mencampur desain menjadi tidak konsisten.
+
+**Aturan Emas:**
+> **Gambar Ingredient Final = Sumber Kebenaran.** Teks Visual Anchor dan deskripsi lokasi di Tahap 4 **wajib diperbarui 100% mengikuti gambar Nano Banana yang benar-benar jadi** (bukan memaksa gambar mengikuti draf Proposal lama).
+
+Checklist wajib sebelum menyusun Prompt Klip:
+1. Cocokkan warna pakaian, hijab/rambut, celana, alas kaki setiap tokoh di gambar hasil Nano Banana.
+2. Cocokkan warna sofa, bantal, meja, vas, motif dinding/lukisan, lampu, dan lantai di gambar lokasi Nano Banana.
+3. Jika ada perbedaan dari Proposal awal, perbarui blok Visual Anchor & Room/Prop Lock terlebih dahulu baru tulis Prompt Klip.
 
 ---
 
@@ -67,6 +83,17 @@ Gunakan detail arsitektur kampung/perumahan berikut agar set terasa otentik namu
 
 ---
 
+## 4B. Kunci Tata Letak & Keadaan Properti (`Room & Prop State Lock`)
+
+Untuk adegan yang bertahan lebih dari 1 klip di **ruangan yang sama**, kunci dua hal ini di setiap klip:
+1. **Anchor Furnitur Tetap:** warna & bentuk benda besar tidak boleh berubah antar-klip (mis. `beige sofa with yellow, sage-green, and coral pillows`, `low wooden coffee table`, `chunky woven beige rug`).
+2. **State Properti per Klip (`Start frame / Continuity`):** nyatakan status benda yang berubah akibat cerita sejak detik `[0:00]` agar tidak hilang lalu muncul tiba-tiba (*pop-in*) atau kembali utuh:
+   - *Contoh State 1 (Sebelum pecah):* `from the very first frame [0s], the intact cream ceramic vase with yellow flowers sits squarely on top of the low wooden coffee table.`
+   - *Contoh State 2 (Sudah pecah):* `from [0s], the coffee table top is empty; broken cream ceramic shards and scattered yellow flowers lie on the beige rug beside the colorful striped ball.`
+   - *Contoh State 3 (Sudah dibersihkan):* `from [0s], the rug is completely clean and the striped ball rests inside the wicker toy basket.`
+
+---
+
 ## 5. Template Prompt Ingredient (Nano Banana)
 
 ### A. Character Full-Body (Netral, Latar Polos)
@@ -82,4 +109,16 @@ Extreme close-up head-and-shoulders claymation portrait of [CHARACTER HEAD, FACE
 ### C. Location Miniature Set (Kosong Tanpa Orang)
 ```text
 Empty miniature practical set of [LOCATION DESCRIPTION], completely empty with zero people and zero characters, handmade claymation / plasticine stop-motion miniature architecture with subtle clay imperfections, tilt-shift shallow depth of field, [LIGHTING: soft warm natural daylight / cool blue dusk and warm streetlamp glow], cinematic vertical 9:16. No text, no subtitles, no logos, no watermark.
+```
+
+### D. Composite Start Frame (Opsional — Gabungkan Karakter + Lokasi untuk Klip 1)
+Gunakan di **Nano Banana** sambil melampirkan gambar Karakter + gambar Lokasi agar tata letak ruangan pada detik `0:00` Klip 1 terkunci 99% persis sebelum dianimasikan dengan mode **Frames to Video** / `EXACT FIRST FRAME`:
+```text
+Place the claymation character from image 1 standing in [STARTING POSE & PROP] inside this exact miniature room from image 2, keeping the exact furniture colors, pillows, wall art, table, and props completely unchanged, handmade claymation / plasticine stop-motion look, tilt-shift shallow depth of field, soft warm natural daylight, vertical 9:16. No text, no subtitles, no logos, no watermark.
+```
+
+### E. `16:9` Character Turnaround & Expression Sheet (Rekomendasi Utama untuk Tab `Characters` Flow)
+Gunakan di **Nano Banana** dengan rasio **`16:9`**, lalu unggah hasilnya ke tab **`Characters`** di sidebar kiri Google Flow (`Portrait` + `Create body` + `Select a voice` + `Character info`) supaya tampak samping, belakang kepala, ekspresi, dan suara tokoh terkunci dengan tag `@NamaKarakter`:
+```text
+Create a clean 16:9 horizontal claymation character turnaround and expression reference sheet of [CHARACTER VISUAL ANCHOR]. On the left two-thirds, show 4 full-body standing views in a neat horizontal row: front view, left side profile, back view, and right side profile, matching exact proportions and outfit details. On the right one-third, show 4 close-up head-and-shoulders facial expressions in a 2x2 grid: [EXPRESSION 1, EXPRESSION 2, EXPRESSION 3, EXPRESSION 4]. Plain solid light-grey matte studio background, soft even studio lighting, handmade claymation / plasticine stop-motion figure with visible fingerprint texture. No text, no labels, no letters, no watermark.
 ```

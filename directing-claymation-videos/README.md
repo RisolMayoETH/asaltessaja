@@ -6,10 +6,10 @@ Skill ini **tidak merender video**—ia menyiapkan semua pemikiran penyutradaraa
 
 ## Alur Kerja 5 Tahap
 
-1. **INTAKE** — Terima ide/naskah (tanya maks 3 hal bila kurang: tokoh utama, punchline, jenis suara).
-2. **PROPOSAL** — Logline, maks 4 karakter + *visual anchor*, maks 4 lokasi, struktur 9 klip × 8s. **Berhenti dan tunggu persetujuan.**
-3. **INGREDIENT** — Prompt gambar Nano Banana (full-body netral & close-up wajah berlatar polos + set lokasi kosong).
-4. **PROMPT KLIP** — 9 blok siap-tempel untuk Veo 3.1 (maks 3 ingredient, *STYLE LOCK* verbatim, shot berkode waktu fleksibel 1–4 shot/klip sesuai dialog, audio, dialog Indonesia, *End frame*, dan *Fallback VO*).
+1. **INTAKE** — Terima ide/naskah (tanya maks 3 hal bila kurang: tokoh utama, punchline, jenis suara & durasi klip `8s`/`15s`).
+2. **PROPOSAL** — Logline, maks 4 karakter + *visual anchor*, maks 4 lokasi + *Room & Prop Lock*, struktur klip. **Berhenti dan tunggu persetujuan.**
+3. **INGREDIENT & SYNC** — Prompt gambar Nano Banana (`16:9` *Character Turnaround Sheet* untuk tab `Characters` Flow dengan `@Tag` & `Select a voice`, atau `9:16` netral + set lokasi kosong + *Composite Keyframe* `KF-1`), lalu **sinkronisasi warna/detail gambar final** sebelum membuat prompt video.
+4. **PROMPT KLIP** — Blok siap-tempel untuk Veo 3.1 / Omni 1.2 Flash (maks 3 ingredient/`@Characters`, *STYLE LOCK* verbatim, `Start frame / Continuity` + kunci arah **180° Kiri–Kanan**, kontak fisik kausal, mode **Standalone `EXACT FIRST FRAME`** atau `Extend`, anti jeda hening & anti kata dobel, *End frame*, dan *Fallback VO* / subtitle).
 5. **RAKIT** — Panduan Scenebuilder (urutan, trim, opsi *Frames to Video*, volume, BGM, watermark pojok kiri atas di editor, ekspor 9:16).
 
 ## Cara Instal

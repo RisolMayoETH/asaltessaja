@@ -14,10 +14,17 @@
 
 ### Video Generation — Veo 3.1 (untuk Klip)
 - **Rasio aspek:** mendukung **9:16 vertical** secara native (termasuk pada *Ingredients to Video*).
-- **Durasi klip:** pilihan `4s`, `6s`, atau `8s`. Saat memakai **Ingredients to Video** (*reference images*) atau resolusi 1080p/4K, durasi otomatis terkunci di **8 detik** — pas dengan struktur **9 klip × 8s = 72 detik**.
-- **Batas Ingredient:** maksimal **3 gambar referensi (*ingredients*)** per generasi klip di *Ingredients to Video*. Karena itu setiap klip hanya boleh memakai kombinasi maks 3 aset (mis. `CHAR-1 Full-Body` + `CHAR-2 Full-Body` + `LOC-1`).
+- **Durasi klip:** pada Veo 3.1 tersedia pilihan `4s`, `6s`, atau `8s` (saat memakai **Ingredients to Video** atau 1080p/4K otomatis terkunci di **8 detik** — pas dengan struktur `9 × 8s = 72s`). Pada model penerus seperti **Gemini Omni Flash 1.2**, beberapa workspace menyediakan generasi hingga **15 detik** per klip.
+- **Batas Ingredient:** maksimal **3 gambar referensi (*ingredients*)** per generasi klip di *Ingredients to Video*. Untuk adegan interior dengan furnitur rinci, sering kali lebih aman memasukkan **2 ingredient utama** (`Karakter` + `Lokasi`) daripada memaksa 3 sekaligus.
 - **Audio bawaan:** Veo 3.1 menghasilkan dialog (dalam tanda kutip), SFX, dan ambience dalam satu kali generate. Jika sistem Flow gagal menghasilkan video/audio akibat error internal, kredit umumnya dikembalikan otomatis, namun pelafalan Bahasa Indonesia kadang masih perlu *dubbing* ulang memakai **Fallback VO**.
 - **Frames to Video:** mendukung **Start frame** (dan opsional **End frame**) untuk mengunci komposisi awal/akhir klip.
+
+### UI Chat Assistant Terbaru Google Flow (`Omni 1.2 Flash` — Desember 2026)
+Di tampilan Google Flow terbaru (chat assistant di panel kanan + sidebar kiri):
+- **Tab `Characters` (Sidebar Kiri):** buat profil per karakter menggunakan **Character Turnaround & Expression Sheet `16:9`** (atau potret polos) -> klik **`Create body`** -> pilih suara di **`Select a voice`** -> isi **`Character info`** -> klik **`Done`**. Panggil di chat memakai **`@NamaKarakter`** (atau tombol `+` -> `Characters`).
+- **Kotak Chat Kanan (`What do you want to create?`):** klik tombol **`+`** untuk melampirkan gambar Keyframe/Ingredient atau video sebelumnya:
+  - **Mode Standalone (`EXACT FIRST FRAME` — Terbaik untuk Video Percakapan):** buat 1 gambar Keyframe adegan (`KF-1`) di Nano Banana, lalu pakai gambar `KF-1` yang sama sebagai **`EXACT FIRST FRAME`** untuk tiap klip standalone `8s`. Kelebihannya: mudah diedit/dipotong rapat di CapCut dan mudah di-generate ulang per klip tanpa merusak klip lain.
+  - **Mode `Continue/extend` (Terbaik untuk Aksi Fisik Berkelanjutan):** lampirkan video Klip N lalu lanjutkan `8s` berikutnya (maksimal ~3 klip / ~30 detik per rangkaian).
 
 ### Catatan Transisi Model Flow (Desember 2026)
 - Google menjadwalkan penghentian **Veo 3.1 Fast**, **Veo 3.1 Quality**, dan **Omni Flash 1.1** di aplikasi Google Flow per **5 Desember 2026** (setelah *Veo Extend* dihentikan 5 November 2026).
@@ -26,21 +33,28 @@
 
 ---
 
-## 2. Urutan Eksekusi Hemat Kredit
+## 2. Urutan Eksekusi Anti-Drift & Hemat Kredit
 
-1. **Uji 1 Klip Dulu (Cara Cek Audio Dialog Indonesia — Pemula):**
-   Sebelum menghabiskan kredit untuk semua aset, lakukan 1 tes singkat ini:
-   - **Langkah 1:** Buka **Nano Banana** (pilih rasio **9:16**), tempel prompt gambar `ING-CHAR-1A` (tokoh utama Full-Body), lalu generate **1 gambar**.
-   - **Langkah 2:** Masuk ke menu video **Ingredients to Video** (pastikan rasio **9:16**, durasi **8s**), unggah gambar `ING-CHAR-1A` tadi sebagai Ingredient, tempel prompt **Klip 1**, lalu klik **Generate**.
-   - **Langkah 3:** Putar hasil video 8 detik dan cek **3 indikator audio**:
-     1. Apakah suara dialog & SFX benar-benar keluar (tidak bisu)?
-     2. Apakah pelafalan Bahasa Indonesia-nya terdengar wajar (tidak terdengar logat aneh atau terpotong)?
-     3. Apakah gerak mulut karakter cukup sinkron dengan kalimatnya?
+1. **Generate Semua Ingredient di Nano Banana Dulu (`9:16`):**
+   Buat Full-Body + Face Close-Up per karakter, lalu Set Kosong per lokasi. Pilih hasil terbersih (tanpa teks/cacat jari).
+2. **Ingredient Sync Check (WAJIB sebelum generate video):**
+   Cocokkan gambar yang keluar dengan teks Proposal (warna baju/hijab, sofa, bantal, vas, properti). Jika ada yang meleset dari rencana awal, **perbarui teks prompt klip mengikuti warna di gambar Ingredient** agar AI video tidak bingung.
+3. **Opsi Composite Start Frame (Kunci Ruangan 99% untuk Klip 1):**
+   Untuk ruangan dengan banyak properti penting (seperti meja, vas, sofa, lukisan), kamu bisa menggabungkan gambar Karakter + Lokasi di **Nano Banana** (lihat Template 5D di `references/style-lock.md`), lalu gunakan hasil gabungannya sebagai **Start frame** di mode **Frames to Video** untuk Klip 1.
+4. **Uji 1 Klip Dulu (Cara Cek Audio & Logika Gerak — Pemula):**
+   Sebelum menghabiskan kredit untuk sisa klip, lakukan 1 tes singkat:
+   - **Langkah 1:** Pilih Klip 1 di **Ingredients to Video** (`9:16`, `8s` atau `15s`) atau **Frames to Video** jika pakai *Composite Start Frame*, tempel prompt Klip 1, lalu klik **Generate**.
+   - **Langkah 2:** Putar hasil video dan cek **4 indikator**:
+     1. Apakah warna sofa/properti/baju sama persis dengan Ingredient?
+     2. Apakah logika fisika gerak masuk akal (kaki menendang bola, bukan bola jalan sendiri)?
+     3. Apakah suara dialog Indonesia & SFX keluar wajar (tidak berulang atau terpotong)?
+     4. Apakah gerak mulut cukup sinkron?
    - **Keputusan lanjutan:**
-     - Jika ketiga indikator **bagus** -> lanjut generate sisa Ingredient & semua klip dengan mode audio bawaan Veo.
-     - Jika audio **bisu / pelafalan aneh** -> **tidak perlu buang kredit** generate ulang klip yang sama; cukup pakai video yang sudah jadi, *mute* bagian dialognya di editor (CapCut), lalu isi suara pakai naskah **Fallback Voice-Over** (atau ubah sisa proyek ke mode VO/SFX saja).
-2. **Generate Semua Ingredient (Nano Banana):** buat Full-Body + Face Close-Up per karakter, lalu Set Kosong per lokasi. Pilih hasil terbersih (tanpa teks/cacat jari).
-3. **Generate Klip 1–9:** masukkan maksimal 3 ingredient per klip, tempel prompt persis, pastikan mode **9:16** dan durasi **8s**. Simpan hasil terbaik per klip.
+     - Jika **bagus** -> lanjut generate Klip 2 ke atas.
+     - Jika audio **bisu / pelafalan aneh** -> **tidak perlu buang kredit** generate ulang klip yang sama; cukup pakai video yang sudah jadi, *mute* bagian dialognya di editor (CapCut), lalu isi suara pakai naskah **Fallback Voice-Over**.
+5. **Protokol Sambungan Klip di Lokasi Sama (`Klip N -> Klip N+1`):**
+   - **Pilihan Utama (`Frames to Video`):** tangkap/simpan **frame terakhir** dari Klip N (pakai fitur *Save frame* di Flow atau screenshot bersih ujung klip), lalu jadikan **Start frame** saat meng-generate Klip N+1. Ini mencegah tata letak ruangan berubah saat pindah dari Klip 1 ke Klip 2.
+   - **Alternatif (`Ingredients to Video`):** jika tetap pakai *Ingredients to Video* untuk Klip N+1 di ruangan yang sama, pastikan shot pembuka Klip N+1 adalah **Close-Up / Insert / Over-the-Shoulder** (bukan Wide Shot penuh ruangan).
 
 ---
 
